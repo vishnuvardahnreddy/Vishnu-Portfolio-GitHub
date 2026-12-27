@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Vishnu Vardhan Reddy, aeronautical engineering student working in simulation, propulsion and structures.">
+<title>Vishnu Vardhan Reddy — Aeronautical Engineering</title>
+<style>
+:root { color-scheme:light; --ink:#111820; --muted:#58636d; --line:#dce3e8; --blue:#116ad6; --dark:#090b0e; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; color:var(--ink); background:#fff; font-family:"Segoe UI",Arial,sans-serif; line-height:1.55; }
+a { color:inherit; }
+a:focus-visible { outline:3px solid #2387ff; outline-offset:4px; }
+.wrap { width:min(1180px,calc(100% - 64px)); margin:auto; }
+.skip { position:absolute; left:-9999px; } .skip:focus { left:16px; top:16px; z-index:10; background:white; color:black; padding:12px; }
+.top { color:#f6f9fc; background:radial-gradient(ellipse at 85% 45%,#142c46 0%,transparent 48%),#080a0d; }
+.nav { min-height:76px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #ffffff30; }
+.brand,.navlinks { display:flex; align-items:center; gap:24px; } .brand,.navlinks a { text-decoration:none; } .brand { font-weight:700; gap:12px; } .navlinks { font-size:14px; color:#c2cbd4; } .navlinks a:hover { color:white; } .mark { display:grid; place-items:center; width:36px; height:36px; border:1px solid #8dbde0; border-radius:10px; color:#b9ddff; font-size:11px; } .hero { display:grid; grid-template-columns:1.15fr .85fr; align-items:center; gap:64px; padding:110px 0 105px; } .eyebrow { font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#55738d; } .top .eyebrow { color:#a1c6e8; }
+h1 { font-size:clamp(46px,6.5vw,78px); line-height:1.02; letter-spacing:-.055em; margin:22px 0; } .lead { font-size:18px; color:#bac7d3; max-width:560px; } .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; } .btn { display:inline-block; padding:13px 20px; border:1px solid #ffffff52; border-radius:14px; text-decoration:none; font-weight:700; font-size:14px; background:#ffffff12; backdrop-filter:blur(14px); } .btn.primary { background:#eaf4ff; color:#092039; border-color:#eaf4ff; } .btn:hover { transform:translateY(-2px); } .art { position:relative; min-height:380px; padding:30px; border:1px solid #ffffff6b; border-radius:28px; background:linear-gradient(145deg,#b9e2ff45,#2d5d8b30 45%,#081d354d); box-shadow:inset 0 1px 2px #fff9,16px 18px 0 #6aabc022,0 30px 70px #0009; backdrop-filter:blur(24px); transform:perspective(900px) rotateY(-5deg); display:flex; flex-direction:column; justify-content:flex-end; gap:8px; overflow:hidden; } .art strong { font-size:32px; line-height:1.05; letter-spacing:-.04em; } .art small { color:#d1eaff; letter-spacing:.12em; font-size:10px; } .aero { position:absolute; right:22px; top:18px; width:48%; height:180px; } .prism { display:none; }
+.section { padding:90px 0; border-top:1px solid var(--line); } .section-head { display:grid; grid-template-columns:1fr 2fr; gap:0 40px; margin-bottom:40px; } .section-head .eyebrow { grid-row:span 2; } .section-head p:not(.eyebrow) { grid-column:2; color:var(--muted); margin:0; } h2 { font-size:clamp(32px,4vw,52px); line-height:1.1; letter-spacing:-.04em; margin:0 0 16px; } h3,p { margin-top:0; }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; } .card { display:block; padding:10px; color:var(--ink); text-decoration:none; border:1px solid #dce6ed; border-radius:22px; background:linear-gradient(145deg,#fff,#f7fafc); box-shadow:inset 0 1px #fff,0 10px 30px #193a5710; transition:transform .2s,box-shadow .2s; } .card:hover { transform:translateY(-5px); box-shadow:0 18px 40px #193a5725; }
+.visual { min-height:220px; padding:28px; border-radius:15px; background:linear-gradient(135deg,#dcecf5,#a9c4d4); display:flex; flex-direction:column; justify-content:space-between; color:#12334a; } .card:nth-child(2) .visual { background:linear-gradient(135deg,#e5e9ed,#bac8d2); } .card:nth-child(3) .visual { background:linear-gradient(135deg,#d9e4eb,#aebfca); } .card:nth-child(4) .visual { background:linear-gradient(135deg,#e7eef0,#bdd3d7); } .visual span { font-size:11px; font-weight:700; letter-spacing:.12em; } .visual b { font-size:clamp(28px,3.5vw,46px); line-height:1; letter-spacing:-.04em; }
+.cardbody { padding:24px; }
+.cardbody h3 { font-size:23px; line-height:1.2; margin:9px 0; }
+.cardbody p,.muted { color:var(--muted); }
+.meta { font-size:12px; text-transform:uppercase; letter-spacing:.1em; font-weight:700; }
+.arrow { display:block; margin-top:22px; font-weight:700; color:#286141; }
+.more a { display:flex; justify-content:space-between; gap:20px; padding:18px 0; border-bottom:1px solid var(--line); text-decoration:none; }
+.more a:hover { color:#286141; }
+.skip { position:absolute; left:16px; top:-100px; z-index:10; background:#fff; padding:12px; }
+.skip:focus { top:16px; }
+.art svg { width:100%; height:100%; min-height:310px; display:block; }
+.art-caption { position:absolute; left:24px; bottom:18px; color:#c9d9c8; font-size:11px; letter-spacing:.12em; text-transform:uppercase; }
+.timeline { border-top:1px solid var(--line); }
+.role { display:grid; grid-template-columns:1fr 1.5fr; gap:24px; padding:25px 0; border-bottom:1px solid var(--line); }
+.role h3 { margin:0 0 6px; font-size:20px; }
+.role p { margin:0; color:var(--muted); }
+.role .date { font-size:13px; font-weight:700; color:#3e7052; }
+.skills { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.skill { padding:24px; background:#e9eee7; border:1px solid var(--line); }
+.skill h3 { margin:0 0 12px; font-size:16px; }
+.skill p { margin:0; color:var(--muted); }
+.contact { background:#102b23; color:#eef5e8; padding:80px 0; }
+.contact-grid { display:grid; grid-template-columns:1.4fr 1fr; gap:40px; align-items:end; }
+.contact h2 { max-width:700px; }
+.contact p { color:#becfc0; max-width:560px; }
+.contact-links { display:flex; flex-direction:column; gap:14px; align-items:flex-start; }
+.contact-links a { text-underline-offset:5px; overflow-wrap:anywhere; }
+footer { background:#102b23; color:#a8bdae; border-top:1px solid #385347; padding:24px 0; font-size:13px; }
+.foot { display:flex; justify-content:space-between; gap:20px; }
+@media (max-width:760px) {
+.wrap { width:calc(100% - 32px); }
+.nav { flex-wrap:wrap; padding:16px 0; gap:14px; }
+.navlinks { width:100%; gap:16px; flex-wrap:wrap; font-size:13px; }
+.hero, .intro, .contact-grid, .grid, .skills, .role { grid-template-columns:1fr; }
+.hero { gap:32px; padding:56px 0; }
+.section { padding:60px 0; }
+.section-head { align-items:flex-start; flex-direction:column; }
+.contact { padding:60px 0; }
+.foot { flex-direction:column; }
+}
+.art svg.aero { width:40%; height:180px; min-height:0; } .contact,footer { background:#090b0e; color:#edf4f8; } .contact p,footer { color:#b8c7d2; } .skill { background:linear-gradient(145deg,#fff,#eff6fa); border-radius:18px; } .intro { display:grid; grid-template-columns:1fr 1.4fr; gap:48px; } @media(max-width:760px) { .intro,.section-head { grid-template-columns:1fr; } .art { transform:none; } }
+</style></head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="#top"><span class="mark">V</span> Vishnu Vardhan Reddy</a><div class="navlinks"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<div class="hero wrap" id="top"><div><p class="eyebrow">AERONAUTICAL ENGINEERING / PORTFOLIO</p><h1>Engineering ideas for flight.</h1><p class="lead">I'm Vishnu Vardhan Reddy, an aeronautical engineering student exploring flow, structures and thermal systems.</p>
+<div class="actions"><a class="btn primary" href="#work">Explore selected work</a><a class="btn" href="https://vishnutangirala.vercel.app/Vishnu_Vardhan_Reddy_Resume.pdf">View resume</a></div></div>
+<div class="art"><svg class="aero" viewBox="0 0 160 180" aria-hidden="true" fill="none" stroke="#e8f9ff" stroke-width="2.5"><path d="M35 12 C20 32 22 53 27 69 H43 C48 53 50 32 35 12Z M25 50 L16 61 V75 L28 67 M45 50 L54 61 V75 L42 67" /><circle cx="35" cy="40" r="5"/><path d="M31 73 L35 84 L39 73"/><path d="M108 15 L113 39 L139 51 V57 L113 52 L112 69 L121 75 V79 L108 75 L95 79 V75 L104 69 L103 52 L77 57 V51 L103 39Z"/><path d="M52 110 L108 146 M108 110 L52 146"/><rect x="70" y="121" width="20" height="14" rx="4"/><circle cx="52" cy="110" r="8"/><circle cx="108" cy="110" r="8"/><circle cx="52" cy="146" r="8"/><circle cx="108" cy="146" r="8"/></svg><span class="prism" aria-hidden="true"><i></i><i></i><i></i></span><small>FIELD NOTES / AEROSPACE</small><strong>Flow.<br>Structure.<br>Flight.</strong><small>CFD / FEA / THERMAL</small></div></div>
+</header><main id="main">
+<section class="section wrap" id="work">
+<div class="section-head"><div><p class="eyebrow">01 / Selected work</p><h2>From concept to analysis.</h2></div><p>Four studies across propulsion, aerodynamics and certification.</p></div>
+<div class="grid">
+<a class="card" href="https://vishnutangirala.vercel.app/work/scramjet-combustor-strut">
+<div class="visual"><span>PROPULSION / 01</span><b>Scramjet<br>strut</b><span>CFD · COMBUSTION</span></div>
+<div class="cardbody"><h3>Scramjet combustor strut</h3><p>A study of supersonic combustion and strut design using CFD.</p><strong>Original case study &rarr;</strong></div></a>
+<a class="card" href="https://vishnutangirala.vercel.app/work/regenerative-cooled-nozzle">
+<div class="visual"><span>PROPULSION / 02</span><b>Regenerative<br>cooling</b><span>THERMAL / CFD</span></div>
+<div class="cardbody"><h3>Regenerative-cooled nozzle</h3><p>Thermal analysis of a cooled rocket nozzle.</p><strong>Original case study &rarr;</strong></div></a>
+<a class="card" href="https://vishnutangirala.vercel.app/work/f1-front-wing"><div class="visual"><span>AERODYNAMICS / 03</span><b>F1 front<br>wing</b><span>CAD / SOLIDWORKS</span></div>
+<div class="cardbody"><h3>2026 Ferrari F1 front wing</h3><p>A multi-element wing sized to FIA 2026 regulations.</p><strong>Original case study &rarr;</strong></div></a>
+<a class="card" href="https://vishnutangirala.vercel.app/work/arjuna-drone-certification"><div class="visual"><span>CERTIFICATION / 04</span><b>ARJUNA<br>2.0</b><span>TECHNICAL WRITING</span></div>
+<div class="cardbody"><h3>ARJUNA 2.0 drone certification</h3><p>Certification documents from flight manuals to test reports at PRYM Aerospace.</p><strong>Original case study &rarr;</strong></div></a>
+</div><div class="more"><h3>More projects</h3>
+<a href="https://vishnutangirala.vercel.app/work/aircraft-wing-fea"><span>Aircraft wing FEA</span><span>Original case study &rarr;</span></a>
+<a href="https://vishnutangirala.vercel.app/work/hydrogen-peroxide-propellant"><span>Hydrogen peroxide propellant</span><span>Original case study &rarr;</span></a>
+<a href="https://vishnutangirala.vercel.app/work/htpb-lox-hybrid-rocket"><span>HTPB / LOX hybrid rocket</span><span>Original case study &rarr;</span></a>
+<a href="https://vishnutangirala.vercel.app/work/arjuna-drone-fea"><span>Arjuna drone and landing gear</span><span>Original case study &rarr;</span></a>
+</div></section>
+<section class="section wrap intro"><div><p class="eyebrow">02 / About</p><h2>Curious about how things fly.</h2></div><div><p>I use simulation to explore how engines, wings and structures behave before they are built. My work spans supersonic combustion, cooled nozzles and drone structures.</p></div></section>
+<section class="section wrap" id="experience"><p class="eyebrow">03 / Experience</p><h2>Learning in practice.</h2>
+<div class="role"><div><h3>PRYM Aerospace</h3><p class="date">Sep 2026 - present</p></div><div><h3>Technical Writer</h3><p>Drone certification documentation, from flight manuals to test reports.</p></div></div>
+<div class="role"><div><h3>Bangalore Aircraft Industries</h3><p class="date">Feb - Mar 2025</p></div><div><h3>FEA Intern</h3><p>Aircraft wing analysis with MSC Nastran and heat transfer studies.</p></div></div>
+<div class="role"><div><h3>Prime Toolings</h3></div><div><h3>CFD and Propulsion Intern</h3><p>ANSYS Fluent work on solid and liquid propulsion projects.</p></div></div>
+<div class="role"><div><h3>Brahmastra Aerospace</h3></div><div><h3>Materials and Structures Intern</h3><p>Studied aircraft materials, structures and components.</p></div></div>
+</section><section class="section wrap" id="skills"><p class="eyebrow">04 / Skills</p><h2>Tools for the work.</h2><div class="skills">
+<div class="skill"><h3>Analysis</h3><p>ANSYS Fluent, FEA and Thermal<br>MSC Nastran<br>NASA CEA<br>OpenFOAM</p></div>
+<div class="skill"><h3>Design</h3><p>SolidWorks<br>CATIA V5<br>OpenVSP</p></div>
+<div class="skill"><h3>Computing</h3><p>MATLAB<br>HTML<br>CSS</p></div>
+</div></section>
+<section class="section wrap" id="education"><p class="eyebrow">05 / Education</p><h2>Grounded in engineering.</h2>
+<div class="role"><div><h3>Parul University</h3><p class="date">2023 &ndash; 2027</p></div><div><h3>B.Tech, Aeronautical Engineering</h3></div></div>
+<h3>Certificates</h3><p>Understanding Incubation and Entrepreneurship &amp; Internet of Things &mdash; NPTEL<br>ANSYS and MATLAB course completion<br>Indian Space Club certificate</p>
+</section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><p class="eyebrow">06 / Contact</p><h2>Let's talk aerospace.</h2>
+<p>For opportunities, collaborations or a conversation about engineering, get in touch.</p></div><div class="contact-links">
+<a href="mailto:vishnutangirala7@gmail.com">vishnutangirala7@gmail.com &rarr;</a>
+<a href="tel:+919390898178">+91 93908 98178 &rarr;</a>
+<a href="https://www.linkedin.com/in/tangiralavishnuvardhanreddy/">LinkedIn &rarr;</a>
+<a href="https://github.com/vishnuvardhanreddy">GitHub &rarr;</a>
+<a href="https://vishnutangirala.vercel.app/Vishnu_Vardhan_Reddy_Resume.pdf">Resume &rarr;</a>
+</div></div></section></main>
+<footer><div class="wrap">Vishnu Vardhan Reddy / Aerospace Engineering</div></footer>
+</body></html>
